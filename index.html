@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    /* إعدادات عامة */
+html, body {
+    overflow-x: hidden;
+    max-width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header ثابت في أعلى الصفحة */
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #fff;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    z-index: 1000;
+    padding: 15px 20px;
+    box-sizing: border-box;
+}
+
+/* تنسيق العنوان والروابط */
+header h3 {
+    margin: 0;
+    display: inline-block;
+}
+
+header nav {
+    display: inline-block;
+    margin-left: 30px;
+}
+
+header nav a {
+    text-decoration: none;
+    color: #333;
+    margin: 0 15px;
+    transition: color 0.3s;
+}
+
+header nav a:hover {
+    color: #007bff;
+}
+
+/* مسافة للمحتوى تحت الـ header */
+body {
+    padding-top: 80px; /* عدّل هذا الرقم حسب ارتفاع الـ header */
+}
+
+/* 📱 Media Queries لجميع الأجهزة */
+
+/* لابتوبات - الروابط حد العنوان */
+@media (max-width: 1440px) and (min-width: 1025px) {
+    header {
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+    }
+    
+    header h3 {
+        margin-right: 20px;
+    }
+    
+    header nav {
+        margin-left: auto;
+    }
+}
+
+/* تابلت - الروابط حد العنوان */
+@media (max-width: 1024px) and (min-width: 769px) {
+    header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+    
+    header nav a {
+        margin: 0 10px;
+        font-size: 14px;
+    }
+}
+
+/* موبايلات كبيرة - الروابط تحت العنوان وبجانب بعض */
+@media (max-width: 768px) and (min-width: 481px) {
+    header {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 10px;
+    }
+    
+    header h3 {
+        margin-bottom: 10px;
+    }
+    
+    header nav {
+        margin-left: 0;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    
+    header nav a {
+        margin: 5px 8px;
+        font-size: 13px;
+    }
+    
+    body {
+        padding-top: 120px;
+    }
+}
+
+/* موبايلات صغيرة - الروابط تحت العنوان وبجانب بعض */
+@media (max-width: 480px) {
+    header {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 8px;
+    }
+    
+    header h3 {
+        margin-bottom: 8px;
+        font-size: 18px;
+    }
+    
+    header nav {
+        margin-left: 0;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    
+    header nav a {
+        margin: 4px 6px;
+        font-size: 12px;
+    }
+    
+    body {
+        padding-top: 130px;
+    }
+}
+</style>
+<body>
+    <header>
+    <h3 data-en="Your Life" data-ar="حياتك">حياتك</h3>
+
+    <button id="langToggle" data-en="EN" data-ar="عربي">EN</button>
+
+    <nav>
+        <a href="#home" data-en="Home" data-ar="الرئيسية">الرئيسية</a>
+        <a href="#about" data-en="About Us" data-ar="من نحن">من نحن</a>
+        <a href="#services" data-en="Insurance Services" data-ar="خدمات التأمين">خدمات التأمين</a>
+        <a href="#plans" data-en="Plans & Packages" data-ar="الخطط والباقات">الخطط والباقات</a>
+        <a href="#claims" data-en="File a Claim" data-ar="تقديم مطالبة">تقديم مطالبة</a>
+        <a href="#faq" data-en="FAQ" data-ar="الأسئلة الشائعة">الأسئلة الشائعة</a>
+        <a href="#contact" data-en="Contact Us" data-ar="تواصل معنا">تواصل معنا</a>
+    </nav>
+</header>
+<p>hello</p>
+<p>Lorem ipsum dolor sit amet.</p>
+<p>Lorem ipsum dolor sit amet.</p>
+<p>Lorem ipsum dolor sit amet.</p>
+<p>Lorem ipsum dolor sit amet.</p>
+<p>Lorem ipsum dolor sit amet.</p>
+<p>Lorem ipsum dolor sit amet.</p>
+<p>Lorem ipsum dolor sit amet.</p>
+<p>Lorem ipsum dolor sit amet.</p>
+<p>Lorem ipsum dolor sit amet.</p>
+<p>Lorem ipsum dolor sit amet.</p>
+<p>Lorem ipsum dolor sit amet.</p>
+<p>Lorem ipsum dolor sit amet.</p>
+<p>Lorem ipsum dolor sit amet.</p>
+<p>Lorem ipsum dolor sit amet.</p>
+<p>Lorem ipsum dolor sit amet.</p>
+<p>Lorem ipsum dolor sit amet.</p>
+<p>Lorem ipsum dolor sit amet.</p>
+<p>Lorem ipsum dolor sit amet.</p>
+<p>Lorem ipsum dolor sit amet.</p>
+<p>Lorem ipsum dolor sit amet.</p>
+<p>Lorem ipsum dolor sit amet.</p>
+<p>Lorem ipsum dolor sit amet.</p>
+<p>Lorem ipsum dolor sit amet.</p>
+<p>Lorem ipsum dolor sit amet.</p>
+<p>Lorem ipsum dolor sit amet.</p>
+<p>Lorem ipsum dolor sit amet.</p>
+<p>Lorem ipsum dolor sit amet.</p>
+<p>Lorem ipsum dolor sit amet.</p>
+<p>Lorem ipsum dolor sit amet.</p>
+<p>Lorem ipsum dolor sit amet.</p>
+<p>Lorem ipsum dolor sit amet.</p>
+<p>Lorem ipsum dolor sit amet.</p>
+<p>Lorem ipsum dolor sit amet.</p>
+<p>Lorem ipsum dolor sit amet.</p>
+<p>Lorem ipsum dolor sit amet.</p>
+<p>Lorem ipsum dolor sit amet.</p>
+<p>Lorem ipsum dolor sit amet.</p>
+<p>Lorem ipsum dolor sit amet.</p>
+<p>Lorem ipsum dolor sit amet.</p>
+<p>Lorem ipsum dolor sit amet.</p>
+<p>Lorem ipsum dolor sit amet.</p>
+</body>
+<script>
+    let currentLang = "en"; // البداية بالإنجليزية لأن النصوص ظاهرة بالفعل
+
+document.getElementById("langToggle").onclick = () => {
+  currentLang = currentLang === "ar" ? "en" : "ar";
+
+  document.querySelectorAll("[data-en][data-ar]").forEach(el => {
+    const newText = el.getAttribute(`data-${currentLang}`);
+    if (newText) {
+      el.textContent = newText;
+    }
+  });
+
+  document.getElementById("langToggle").textContent =
+    currentLang === "ar" ? "EN" : "AR";
+}; 
+</script>
+</html>
